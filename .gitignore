@@ -1,0 +1,4 @@
+.DS_Store
+
+# Claude Code がローカルで書くもの。settings.json は共有する余地があるので除外しない
+.claude/command_histories.log
